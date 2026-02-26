@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telha Clarke — Melbourne based Architecture & Interior Design studio</title>
+  <meta name="description"
+    content="Melbourne based architecture and interior design studio working across diverse project types in Australia and internationally.">
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-top-bar">
+      <div class="loader-text-left">
+        Design studio<br>Architecture & interior
+      </div>
+      <div class="loader-text-center">
+        South Yarra<br>Australia
+      </div>
+      <div class="loader-text-right">
+        Loading<br><span id="loaderPercentage">0%</span>
+      </div>
+    </div>
+    <div class="loader-giant-logo">
+      <svg class="logo-bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1512.19 150.48">
+        <path fill="currentColor" d="M47.28,142.84V23.86H7.11V7.64h126.69V23.86h-40.17v118.97H47.28Z" />
+        <path fill="currentColor"
+          d="M259.92,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+        <path fill="currentColor"
+          d="M278.66,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M379.48,142.84V7.64h46.35v57.36h40.17V7.64h46.35V142.84h-46.35v-61.61h-40.17v61.61h-46.35Z" />
+        <path fill="currentColor"
+          d="M619.16,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L573.39,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+        <path fill="currentColor"
+          d="M875.06,142.84h-39.01c-11.59,0-22.57-1.45-32.93-4.35-10.36-2.9-19.41-7.21-27.14-12.94-7.72-5.73-13.87-12.84-18.45-21.34-4.57-8.5-6.86-18.35-6.86-29.55,0-11.71,2.29-21.82,6.86-30.32,4.57-8.5,10.72-15.45,18.45-20.86,7.72-5.41,16.77-9.4,27.14-11.97,10.36-2.57,21.34-3.86,32.93-3.86h39.01V23.86h-37.47c-11.59,0-20.76,3.41-27.52,11.78-6.76,8.37-10.14,21.38-10.14,39.01,0,17.77,3.38,31,10.14,39.69,6.76,8.69,15.94,12.26,27.52,12.26h5.99s31.48,0,31.48,0v16.22Z" />
+        <path fill="currentColor"
+          d="M893.8,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M1082.69,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L1036.91,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+        <path fill="currentColor"
+          d="M1170.18,7.64h57.94V23.86h-26.08c-5.33,0-9.66,4.32-9.66,9.66v109.31h-46.35V31.78c0-13.33,10.81-24.14,24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M1332.8,142.84l-25.88-60.26-14.1,14.49v45.77h-45.96V7.64h45.96V72.15l62.19-64.51h24.72l-39.01,40.17,43.07,95.02h-50.99Z" />
+        <path fill="currentColor"
+          d="M1505.08,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+      </svg>
+      <svg class="logo-fill" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1512.19 150.48">
+        <path fill="currentColor" d="M47.28,142.84V23.86H7.11V7.64h126.69V23.86h-40.17v118.97H47.28Z" />
+        <path fill="currentColor"
+          d="M259.92,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+        <path fill="currentColor"
+          d="M278.66,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M379.48,142.84V7.64h46.35v57.36h40.17V7.64h46.35V142.84h-46.35v-61.61h-40.17v61.61h-46.35Z" />
+        <path fill="currentColor"
+          d="M619.16,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L573.39,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+        <path fill="currentColor"
+          d="M875.06,142.84h-39.01c-11.59,0-22.57-1.45-32.93-4.35-10.36-2.9-19.41-7.21-27.14-12.94-7.72-5.73-13.87-12.84-18.45-21.34-4.57-8.5-6.86-18.35-6.86-29.55,0-11.71,2.29-21.82,6.86-30.32,4.57-8.5,10.72-15.45,18.45-20.86,7.72-5.41,16.77-9.4,27.14-11.97,10.36-2.57,21.34-3.86,32.93-3.86h39.01V23.86h-37.47c-11.59,0-20.76,3.41-27.52,11.78-6.76,8.37-10.14,21.38-10.14,39.01,0,17.77,3.38,31,10.14,39.69,6.76,8.69,15.94,12.26,27.52,12.26h5.99s31.48,0,31.48,0v16.22Z" />
+        <path fill="currentColor"
+          d="M893.8,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M1082.69,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L1036.91,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+        <path fill="currentColor"
+          d="M1170.18,7.64h57.94V23.86h-26.08c-5.33,0-9.66,4.32-9.66,9.66v109.31h-46.35V31.78c0-13.33,10.81-24.14,24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M1332.8,142.84l-25.88-60.26-14.1,14.49v45.77h-45.96V7.64h45.96V72.15l62.19-64.51h24.72l-39.01,40.17,43.07,95.02h-50.99Z" />
+        <path fill="currentColor"
+          d="M1505.08,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="/" class="header-logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1512.19 150.48">
+        <path fill="currentColor" d="M47.28,142.84V23.86H7.11V7.64h126.69V23.86h-40.17v118.97H47.28Z" />
+        <path fill="currentColor"
+          d="M259.92,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+        <path fill="currentColor"
+          d="M278.66,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M379.48,142.84V7.64h46.35v57.36h40.17V7.64h46.35V142.84h-46.35v-61.61h-40.17v61.61h-46.35Z" />
+        <path fill="currentColor"
+          d="M619.16,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L573.39,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+        <path fill="currentColor"
+          d="M875.06,142.84h-39.01c-11.59,0-22.57-1.45-32.93-4.35-10.36-2.9-19.41-7.21-27.14-12.94-7.72-5.73-13.87-12.84-18.45-21.34-4.57-8.5-6.86-18.35-6.86-29.55,0-11.71,2.29-21.82,6.86-30.32,4.57-8.5,10.72-15.45,18.45-20.86,7.72-5.41,16.77-9.4,27.14-11.97,10.36-2.57,21.34-3.86,32.93-3.86h39.01V23.86h-37.47c-11.59,0-20.76,3.41-27.52,11.78-6.76,8.37-10.14,21.38-10.14,39.01,0,17.77,3.38,31,10.14,39.69,6.76,8.69,15.94,12.26,27.52,12.26h5.99s31.48,0,31.48,0v16.22Z" />
+        <path fill="currentColor"
+          d="M893.8,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M1082.69,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L1036.91,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+        <path fill="currentColor"
+          d="M1170.18,7.64h57.94V23.86h-26.08c-5.33,0-9.66,4.32-9.66,9.66v109.31h-46.35V31.78c0-13.33,10.81-24.14,24.14-24.14Z" />
+        <path fill="currentColor"
+          d="M1332.8,142.84l-25.88-60.26-14.1,14.49v45.77h-45.96V7.64h45.96V72.15l62.19-64.51h24.72l-39.01,40.17,43.07,95.02h-50.99Z" />
+        <path fill="currentColor"
+          d="M1505.08,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+      </svg>
+    </a>
+
+    <div class="header-nav-desktop">
+      <a href="/works/" class="link-underline">Work</a><span class="comma">, </span>
+      <a href="/process/" class="link-underline">Process</a><span class="comma">, </span>
+      <a href="/studio/" class="link-underline">Studio</a>
+    </div>
+
+    <div class="header-meta-desktop">
+      <span class="header-time" id="headerTimeSpan" style="color: rgba(255,255,255,0.4); transition: color 0.3s;">07:23
+        AM</span> South Yarra, AUS
+    </div>
+
+    <a href="/contact/" class="header-contact-desktop link-underline">Contact</a>
+
+    <button class="header-menu-btn" id="menuOpenBtn">Menu</button>
+  </header>
+
+  <!-- MENU OVERLAY -->
+  <div class="menu-overlay" id="menuOverlay">
+    <div class="menu-overlay-header">
+      <a href="/" class="header-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1512.19 150.48">
+          <path fill="currentColor" d="M47.28,142.84V23.86H7.11V7.64h126.69V23.86h-40.17v118.97H47.28Z" />
+          <path fill="currentColor"
+            d="M259.92,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+          <path fill="currentColor"
+            d="M278.66,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+          <path fill="currentColor"
+            d="M379.48,142.84V7.64h46.35v57.36h40.17V7.64h46.35V142.84h-46.35v-61.61h-40.17v61.61h-46.35Z" />
+          <path fill="currentColor"
+            d="M619.16,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L573.39,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+          <path fill="currentColor"
+            d="M875.06,142.84h-39.01c-11.59,0-22.57-1.45-32.93-4.35-10.36-2.9-19.41-7.21-27.14-12.94-7.72-5.73-13.87-12.84-18.45-21.34-4.57-8.5-6.86-18.35-6.86-29.55,0-11.71,2.29-21.82,6.86-30.32,4.57-8.5,10.72-15.45,18.45-20.86,7.72-5.41,16.77-9.4,27.14-11.97,10.36-2.57,21.34-3.86,32.93-3.86h39.01V23.86h-37.47c-11.59,0-20.76,3.41-27.52,11.78-6.76,8.37-10.14,21.38-10.14,39.01,0,17.77,3.38,31,10.14,39.69,6.76,8.69,15.94,12.26,27.52,12.26h5.99s31.48,0,31.48,0v16.22Z" />
+          <path fill="currentColor"
+            d="M893.8,118.69V7.64h46.35V116.96c0,5.33,4.32,9.66,9.66,9.66h26.08v16.22h-57.94c-13.33,0-24.14-10.81-24.14-24.14Z" />
+          <path fill="currentColor"
+            d="M1082.69,142.84l-12.56-35.54h-48.67l-12.17,35.54h-19.51L1036.91,7.64h45.97l49.25,135.19h-49.44Zm-55.82-51.76h37.47l-19.12-53.69-18.35,53.69Z" />
+          <path fill="currentColor"
+            d="M1170.18,7.64h57.94V23.86h-26.08c-5.33,0-9.66,4.32-9.66,9.66v109.31h-46.35V31.78c0-13.33,10.81-24.14,24.14-24.14Z" />
+          <path fill="currentColor"
+            d="M1332.8,142.84l-25.88-60.26-14.1,14.49v45.77h-45.96V7.64h45.96V72.15l62.19-64.51h24.72l-39.01,40.17,43.07,95.02h-50.99Z" />
+          <path fill="currentColor"
+            d="M1505.08,126.61v16.22h-83.24c-13.33,0-24.14-10.81-24.14-24.14V7.64h107.38V23.86h-61.03v41.14h52.53v16.22h-52.53v35.73c0,5.33,4.32,9.66,9.66,9.66h51.37Z" />
+        </svg>
+      </a>
+      <button class="menu-close-btn" id="menuCloseBtn">Close</button>
+    </div>
+    <div class="menu-body">
+      <nav class="menu-nav" id="menuNav">
+        <a href="/">Home</a>
+        <a href="/works/">Work</a>
+        <a href="/process/">Process</a>
+        <a href="/studio/">Studio</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="menu-footer">
+        <div class="menu-social">
+          <a href="https://www.instagram.com/telhaclarke/" target="_blank" rel="noopener">Instagram</a><span
+            class="comma">,</span>
+          <a href="https://www.linkedin.com/company/telhaclarke" target="_blank" rel="noopener">Linkedin</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE WRAPPER -->
+  <div class="page-wrapper">
+    <main>
+
+      <!-- GSAP PINNED HERO SEQUENCE -->
+      <section class="hero-pin-wrapper" id="heroPinWrapper">
+        <div class="hero-sticky" id="heroSticky">
+
+          <div class="hero-image-scale-box" id="heroImageScaleBox">
+            <img src="assets/images/hero.jpg" alt="Telha Clarke Architecture">
+          </div>
+
+          <div class="hero-overlay-text">
+            <div class="hero-bottom-left">
+              <a href="#" class="hero-scroll-indicator" id="heroScrollIndicator">[Scroll down]</a>
+            </div>
+            <div class="hero-bottom-right">
+              <h1 class="hero-tagline" id="heroTitle">Driven by History, Centered on<br>Context,<br>Embracing Culture
+              </h1>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ACKNOWLEDGEMENT + STUDIO INTRO (Two-column) -->
+      <section class="acknowledgement-studio">
+        <div class="ack-studio-grid">
+          <div class="ack-studio-left">
+            <div class="studio-intro-image">
+              <img src="assets/images/loller-22.jpg" alt="Architecture detail">
+            </div>
+          </div>
+          <div class="ack-studio-right">
+            <p class="ack-text reveal">We connect, create and work on the lands of Aboriginal and Torres Strait Islander
+              peoples throughout
+              Australia. We acknowledge First Nations' ancient histories, cultures, and ongoing connections to Country,
+              and
+              we pay our respect to Elders past and present.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT TEXT -->
+      <section class="about-text">
+        <h2 class="about-heading" id="aboutHeading">Telha Clarke is a Melbourne based Architecture &amp; Interior Design
+          studio, designing
+          various project typologies across Australia and Internationally.</h2>
+        <div class="about-desc reveal">
+          <p>With experience covering a range of typologies; from single &amp; multi-residential, seniors living,
+            student accommodation, social housing, hotels, hospitality and workplace. We believe human touch must drive
+            creativity.</p>
+        </div>
+      </section>
+
+      <!-- SELECTED WORKS -->
+      <section class="selected-works">
+        <!-- The user expects vertical scroll of huge titles -->
+        <div class="works-grid">
+
+          <!-- Work 1: Loller -->
+          <a class="work-card reveal" href="/work/loller-street/">
+            <div class="work-card-header">
+              <span class="bracket bracket-left">[</span>
+              <span class="work-card-title">Loller</span>
+              <span class="bracket bracket-right">]</span>
+            </div>
+            <div class="work-card-content">
+              <div class="work-card-image">
+                <img src="assets/images/loller-28.jpg" alt="Loller Street">
+              </div>
+              <div class="work-card-meta">
+                <span class="work-card-category">Multi-residential</span>
+                <span class="work-card-year">2025</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Work 2: Penthouse Vivace -->
+          <a class="work-card reveal" href="/work/penthouse-vivace/">
+            <div class="work-card-header">
+              <span class="bracket bracket-left">[</span>
+              <span class="work-card-title">Penthouse Vivace</span>
+              <span class="bracket bracket-right">]</span>
+            </div>
+            <div class="work-card-content">
+              <div class="work-card-image">
+                <img src="assets/images/cn-residence.jpg" alt="Penthouse Vivace Interior">
+              </div>
+              <div class="work-card-meta">
+                <span class="work-card-category">Residential</span>
+                <span class="work-card-year">2025</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Work 3: Southbank Tower -->
+          <a class="work-card reveal" href="/work/southbank-tower/">
+            <div class="work-card-header">
+              <span class="bracket bracket-left">[</span>
+              <span class="work-card-title">Southbank Tower</span>
+              <span class="bracket bracket-right">]</span>
+            </div>
+            <div class="work-card-content">
+              <div class="work-card-image">
+                <img src="assets/images/sb-tower.jpg" alt="Southbank Tower">
+              </div>
+              <div class="work-card-meta">
+                <span class="work-card-category">Multi-residential</span>
+                <span class="work-card-year">2019</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- ALL WORK (reference layout: sticky CTA surrounded by grid images) -->
+      <section class="all-work-section">
+
+        <!-- Sticky CTA: collapses via negative margin so grid overlaps it -->
+        <div class="all-work-sticky-cta">
+          <a href="/works/" class="all-work-cta">
+            <span>All Work</span><sup>(27)</sup>
+          </a>
+        </div>
+
+        <!-- Grid rows: margin-top:60vh pushes row1 items to straddle the CTA line -->
+        <div class="all-work-grids">
+
+          <!-- Grid Row 1 (items appear above+beside 'All Work') -->
+          <div class="aw-grid">
+            <!-- Large: cols 1-3, shifted left -->
+            <div class="aw-cell aw-col-1-3">
+              <div class="aw-img-wrap aw-large aw-shift-left">
+                <img src="assets/images/hepburn.jpg" alt="">
+              </div>
+            </div>
+            <!-- Small: col 4, translate down -->
+            <div class="aw-cell aw-col-4">
+              <div class="aw-img-wrap aw-small aw-translate-down">
+                <img src="assets/images/parlington.jpg" alt="">
+              </div>
+            </div>
+            <!-- Medium: cols 6-7, opacity 0.4 -->
+            <div class="aw-cell aw-col-6-7">
+              <div class="aw-img-wrap aw-medium aw-opacity-40">
+                <img src="assets/images/loller-19.jpg" alt="">
+              </div>
+            </div>
+            <!-- Medium: cols 9-10, translate up -->
+            <div class="aw-cell aw-col-9-10">
+              <div class="aw-img-wrap aw-medium aw-translate-up">
+                <img src="assets/images/image9.jpg" alt="">
+              </div>
+            </div>
+            <!-- Small: col 12, opacity 0.2, translate up -->
+            <div class="aw-cell aw-col-12">
+              <div class="aw-img-wrap aw-small aw-opacity-20 aw-translate-up">
+                <img src="assets/images/cn-residence-22.jpg" alt="">
+              </div>
+            </div>
+          </div>
+
+          <!-- Grid Row 2 (items appear below 'All Work', center one zooms) -->
+          <div class="aw-grid">
+            <!-- Large: cols 1-4 on desktop (order-last on mobile) -->
+            <div class="aw-cell aw-col-1-2">
+              <div class="aw-img-wrap aw-large aw-shift-left">
+                <img src="assets/images/ormond.jpg" alt="">
+              </div>
+            </div>
+            <!-- Small: col 4 on desktop, opacity 0.2, -translate-y-1/2 mobile, translate-y-1/2 desktop -->
+            <div class="aw-cell aw-col-3">
+              <div class="aw-img-wrap aw-small aw-opacity-20 aw-translate-down-half">
+                <img src="assets/images/kensington.jpg" alt="">
+              </div>
+            </div>
+            <!-- CENTER: cols 5-7 on desktop — this zooms to full viewport on scroll -->
+            <div class="aw-cell aw-col-5-7" id="awCenterCell">
+              <div class="aw-img-wrap aw-medium" id="awCenterImg">
+                <img src="assets/images/stanhope.jpg" alt="">
+              </div>
+            </div>
+            <!-- Large right: cols 10-13 on desktop only -->
+            <div class="aw-cell aw-col-10-13">
+              <div class="aw-img-wrap aw-large">
+                <img src="assets/images/italian-club.jpg" alt="">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom pill (sticky at bottom, dark pill matching original) -->
+        <div class="all-work-bottom-bar">
+          <a href="/works/" class="aw-bottom-link">All Work</a>
+          <a href="/works/" class="aw-bottom-discover">
+            Discover
+            <svg class="aw-bottom-discover-icon" width="14" height="14" viewBox="0 0 14 14" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M7.44141 0.800781C7.676 0.800781 7.866 0.991044 7.86621 1.22559V4.83398C7.86621 5.55195 8.44902 6.13477 9.16699 6.13477H12.7754C13.0099 6.13498 13.2002 6.32498 13.2002 6.55957V7.44238C13.2002 7.67697 13.0099 7.86698 12.7754 7.86719H9.16699C8.44902 7.86719 7.86621 8.45 7.86621 9.16797V12.7764C7.866 13.0109 7.676 13.2012 7.44141 13.2012H6.55859C6.324 13.2012 6.134 13.0109 6.13379 12.7764V9.16797C6.13379 8.45 5.55098 7.86719 4.83301 7.86719H1.22461C0.990068 7.86698 0.799805 7.67697 0.799805 7.44238V6.55957C0.799805 6.32498 0.990068 6.13498 1.22461 6.13477H4.83301C5.55098 6.13477 6.13379 5.55195 6.13379 4.83398V1.22559C6.134 0.991045 6.324 0.800781 6.55859 0.800781H7.44141Z"
+                fill="currentColor" />
+            </svg>
+          </a>
+        </div>
+
+      </section>
+
+
+
+
+
+      <!-- VISION SECTION (pinned horizontal scroll) -->
+      <section class="vision-pin-wrapper" id="visionSection">
+        <div class="vision-sticky" id="visionSticky">
+
+          <!-- Full-bleed background image -->
+          <div class="vision-bg" id="visionBg">
+            <img src="assets/images/stanhope.jpg" alt="Vision" id="visionBgImg">
+            <div class="vision-overlay"></div>
+          </div>
+
+          <!-- Horizontal titles track —scrolls left via GSAP -->
+          <div class="vision-titles-area">
+            <div class="vision-titles-track" id="visionTrack">
+              <h3 class="vision-title" data-index="0">Design integrity</h3>
+              <h3 class="vision-title" data-index="1">Innovation</h3>
+              <h3 class="vision-title" data-index="2">Enhanced living</h3>
+            </div>
+          </div>
+
+          <!-- Meta row: 03 ──────────────── VISION -->
+          <div class="vision-meta-row">
+            <span class="vision-meta-num">03</span>
+            <div class="vision-meta-line"></div>
+            <span class="vision-meta-label">VISION</span>
+          </div>
+
+          <!-- Body text updates per active title -->
+          <div class="vision-body-panel">
+            <div class="vision-desc active" data-index="0">
+              <p>Our design aesthetic is established through a consistent process and a detailed concept brief, which
+                considers client needs, site context, and the future occupiers. We combine and test these elements to
+                create a singular design vision concealing many influencing layers. This singular vision, like a piece
+                of artwork, is unique and individual. We believe the principles of design quality should always be
+                present no matter the project brief or building scale.</p>
+            </div>
+            <div class="vision-desc" data-index="1">
+              <p>Telha Clarke welcomes innovation through research and technology to contribute new ideas and
+                challenging theories. We see technology as a tool, we engage with it and it is integral to our work,
+                however we believe human touch must drive creativity. We heavily invest time in research through leading
+                industry seminars, University tutoring and participation in international study tours.</p>
+            </div>
+            <div class="vision-desc" data-index="2">
+              <p>We believe enhanced user experience and well-being should be at the forefront of design. We constantly
+                consider the impact of design on the end user to ensure our designs promote positive human interaction
+                and encourage healthier, enriched experiences.</p>
+            </div>
+          </div>
+
+
+
+        </div>
+      </section>
+
+      <!-- METHOD / PROCESS BLOCK -->
+      <section class="method-section" id="methodSection">
+        <div class="method-layout">
+
+          <div class="method-left-col">
+            <!-- Inline Method List -->
+            <div class="method-inline-list" id="methodList">
+              <span class="method-item active" data-index="0">Schematic Design <sup>(01)</sup></span> <span
+                class="method-separator">/</span>
+              <span class="method-item" data-index="1">Development & Town Planning Applications <sup>(02)</sup></span>
+              <span class="method-separator">/</span>
+              <span class="method-item" data-index="2">Design Development <sup>(03)</sup></span> <span
+                class="method-separator">/</span>
+              <span class="method-item" data-index="3">Marketing <sup>(04)</sup></span> <span
+                class="method-separator">/</span>
+              <span class="method-item" data-index="4">Interior Design <sup>(05)</sup></span> <span
+                class="method-separator">/</span>
+              <span class="method-item" data-index="5">Construction Documentation <sup>(06)</sup></span> <span
+                class="method-separator">/</span>
+              <span class="method-item" data-index="6">Contract Administration <sup>(07)</sup></span>
+            </div>
+
+            <!-- Bottom descriptions -->
+            <div class="method-bottom-info">
+              <div class="method-label"><span class="method-num">04</span> METHOD</div>
+              <div class="method-desc">
+                <p>The scope of our Studio covers all stages within Architecture and Interior Design. We offer an end to
+                  end level of service from early concepts through to practical completion.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sticky Image Panel -->
+          <div class="method-image-panel">
+            <div class="method-imgs">
+              <img class="method-img active" src="assets/images/loller-28.jpg" alt="Schematic Design">
+              <img class="method-img" src="assets/images/cn-residence.jpg" alt="Town Planning">
+              <img class="method-img" src="assets/images/sb-tower.jpg" alt="Design Development">
+              <img class="method-img" src="assets/images/image9.jpg" alt="Marketing">
+              <img class="method-img" src="assets/images/loller-22.jpg" alt="Interior Design">
+              <img class="method-img" src="assets/images/kensington.jpg" alt="Construction">
+              <img class="method-img" src="assets/images/italian-club.jpg" alt="Contract Administration">
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PRE-FOOTER (Contact & Links) -->
+      <section class="pre-footer">
+        <div class="pre-footer-top">
+          <div class="pre-footer-cta">
+            <p class="pre-footer-subtitle">Talk to us about your project</p>
+            <a href="/contact/" class="pre-footer-title">Contact us</a>
+          </div>
+
+          <div class="pre-footer-links">
+            <a href="/">Home</a>
+            <a href="/works/">Work</a>
+            <a href="/studio/">Studio</a>
+            <a href="/process/">Process</a>
+            <a href="/contact/">Contact</a>
+          </div>
+
+          <div class="pre-footer-contact">
+            <div class="contact-row">
+              <span class="contact-label">L</span>
+              <address>59 Garden Street<br>South Yarra<br>Victoria, Australia 3141</address>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">P</span>
+              <a href="tel:+61386725999">+61 3 8672 5999</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">C</span>
+              <a href="mailto:contact@telhaclarke.com.au">contact@telhaclarke.com.au</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pre-footer-bottom">
+          <div class="pf-bottom-col">
+            <p>Subscribe to our newsletter</p>
+          </div>
+          <div class="pf-bottom-col">
+            <form class="newsletter-form">
+              <input type="email" placeholder="Enter your email" required>
+              <button type="submit">→</button>
+            </form>
+          </div>
+          <div class="pf-bottom-col">
+            <button class="back-to-top" id="backToTopBtn">Back to top</button>
+          </div>
+          <div class="pf-bottom-col">
+            <a href="https://www.instagram.com/telhaclarke/" target="_blank" rel="noopener">Instagram</a>,
+            <a href="https://www.linkedin.com/company/telhaclarke" target="_blank" rel="noopener">Linkedin</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- FOOTER (Wordmark & Legal) -->
+  <footer class="footer">
+
+    <div class="footer-wordmark">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMid meet">
+        <text x="50%" y="100" text-anchor="middle" font-family="Europa-Grotesk, sans-serif" font-size="110"
+          font-weight="500" fill="white" letter-spacing="20" opacity="1">TELHA CLARKE</text>
+      </svg>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-col footer-copyright">All rights reserved © Telha Clarke 2025</div>
+      <div class="footer-bottom-col"><a href="/privacy-policy/">Privacy policy</a></div>
+      <div class="footer-bottom-col"><a href="/terms-of-service/">Terms of services</a></div>
+      <div class="footer-bottom-col footer-credits">Website by <a href="https://thomasmonavon.com/" target="_blank"
+          rel="noopener" style="text-decoration: underline; text-underline-offset: 4px;">TM</a> & <a
+          href="https://gregorylalle.com/" target="_blank" rel="noopener"
+          style="text-decoration: underline; text-underline-offset: 4px;">GL</a></div>
+    </div>
+  </footer>
+
+  <!-- STICKY WIDGET -->
+  <div class="sticky-widget" id="stickyWidget">
+    <div class="sticky-widget-title" id="stickyWidgetTitle">
+      <span class="current" style="display: block; padding: 1rem 1.6rem;">All Work</span>
+    </div>
+    <a href="/works/" class="sticky-widget-cta">Discover +</a>
+  </div>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // ===== LENIS SMOOTH SCROLL =====
+    const lenis = new Lenis({
+      duration: 1.2,
+      easing: (t) => 1 - Math.pow(1 - t, 5), // Quintic ease-out (matches original)
+      smoothWheel: true,
+    });
+
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+
+    // ===== CUSTOM CURSOR =====
+    const cursorDot = document.getElementById('cursorDot');
+    let cursorX = 0, cursorY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      cursorX = e.clientX;
+      cursorY = e.clientY;
+      gsap.to(cursorDot, {
+        x: cursorX,
+        y: cursorY,
+        duration: 0.15,
+        ease: 'power2.out'
+      });
+    });
+
+    // Expand cursor on interactive elements
+    const interactiveEls = document.querySelectorAll('a, button, .work-card, .image-label-cta, .sticky-widget-cta');
+    interactiveEls.forEach(el => {
+      el.addEventListener('mouseenter', () => cursorDot.classList.add('active'));
+      el.addEventListener('mouseleave', () => cursorDot.classList.remove('active'));
+    });
+
+    // ===== LOADER =====
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('loader');
+      const loaderPercentage = document.getElementById('loaderPercentage');
+      const logoFill = document.querySelector('.logo-fill');
+
+      // Initialize clip-path
+      logoFill.style.clipPath = 'inset(100% 0 0 0)';
+
+      // Animate percentage from 0 to 99 over 1.2s
+      let progress = { val: 0 };
+      gsap.to(progress, {
+        val: 100,
+        duration: 1.4,
+        ease: 'power2.inOut',
+        onUpdate: function () {
+          const rounded = Math.min(Math.floor(progress.val), 99);
+          if (progress.val < 100) {
+            loaderPercentage.innerText = rounded + '%';
+          } else {
+            loaderPercentage.innerText = '100%';
+          }
+          logoFill.style.clipPath = `inset(${100 - progress.val}% 0 0 0)`;
+        }
+      });
+
+      setTimeout(() => {
+        loader.classList.add('hidden');
+
+        // ===== HERO TITLE LINE-BY-LINE REVEAL =====
+        const heroTitle = document.querySelector('#heroTitle');
+        if (heroTitle) {
+          // Split lines manually
+          const html = heroTitle.innerHTML;
+          const parts = html.split('<br>');
+          heroTitle.innerHTML = parts.map(part =>
+            `<span class="line"><span class="line-inner">${part.trim()}</span></span>`
+          ).join('');
+
+          gsap.from('#heroTitle .line-inner', {
+            yPercent: 110,
+            duration: 1.1,
+            stagger: 0.1,
+            ease: 'expo.out',
+            delay: 0.3
+          });
+        }
+
+        // ===== HERO IMAGE PARALLAX (image starts full, subtle scroll drift) =====
+        gsap.to('#heroImageScaleBox img', {
+          yPercent: 12,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#heroPinWrapper',
+            start: 'top top',
+            end: 'bottom top',
+            scrub: true,
+          }
+        });
+      }, 1800);
+    });
+
+    // ===== MENU TOGGLE =====
+    const menuOverlay = document.getElementById('menuOverlay');
+    const menuOpenBtn = document.getElementById('menuOpenBtn');
+    const menuCloseBtn = document.getElementById('menuCloseBtn');
+
+    menuOpenBtn.addEventListener('click', () => {
+      menuOverlay.classList.add('active');
+      lenis.stop();
+    });
+
+    menuCloseBtn.addEventListener('click', () => {
+      menuOverlay.classList.remove('active');
+      lenis.start();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menuOverlay.classList.contains('active')) {
+        menuOverlay.classList.remove('active');
+        lenis.start();
+      }
+    });
+
+    // ===== HEADER SCROLL =====
+    const header = document.getElementById('header');
+    const heroSection = document.getElementById('heroPinWrapper');
+
+    ScrollTrigger.create({
+      trigger: heroSection,
+      start: 'bottom 80px',
+      onEnter: () => header.classList.add('scrolled-past-hero'),
+      onLeaveBack: () => header.classList.remove('scrolled-past-hero'),
+    });
+
+    // ===== SCROLL REVEAL =====
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // ===== SELECTED WORKS — ENTRANCE ANIMATION =====
+    document.querySelectorAll('.work-card').forEach(card => {
+      const leftBracket = card.querySelector('.bracket-left');
+      const rightBracket = card.querySelector('.bracket-right');
+      const image = card.querySelector('.work-card-image img');
+      const title = card.querySelector('.work-card-title');
+
+      // Entrance: Brackets squeeze from edges, Title fades in, Image scales from 1.2 -> 1
+      const entranceTl = gsap.timeline({
+        scrollTrigger: {
+          trigger: card,
+          start: 'top bottom',
+          end: 'top 20%',
+          scrub: true,
+        }
+      });
+
+      entranceTl
+        .fromTo(leftBracket, { x: '-40vw' }, { x: 0, ease: 'none' }, 0)
+        .fromTo(rightBracket, { x: '40vw' }, { x: 0, ease: 'none' }, 0)
+        .fromTo(image, { scale: 1.2 }, { scale: 1, ease: 'none' }, 0)
+        .fromTo(title, { scale: 0.95, opacity: 0 }, { scale: 1, opacity: 1, ease: 'none' }, 0);
+
+      // Exit: image scales down, wrapper moves up, meta slides out
+      const exitTl = gsap.timeline({
+        scrollTrigger: {
+          trigger: card,
+          start: 'top top',
+          end: 'bottom top',
+          scrub: 0.1,
+        }
+      });
+
+      exitTl
+        .to(image, { scale: 0.5, ease: 'none' }, 0)
+        .to(card, { yPercent: -30, ease: 'none' }, 0);
+
+      const metaSpans = card.querySelectorAll('.work-card-meta span');
+      metaSpans.forEach(span => {
+        exitTl.to(span, { yPercent: -100, ease: 'none' }, 0);
+      });
+    });
+
+    // ===== SECOND SECTION ENTRY — SLIDES OVER HERO (reference integration) =====
+    const ackStudio = document.querySelector('.acknowledgement-studio');
+    const heroImg = document.querySelector('.hero-image-scale-box img');
+
+    if (ackStudio) {
+      // Slide the acknowledgement section up and flatten its border-radius as it enters
+      gsap.to(ackStudio, {
+        y: 0,
+        borderRadius: '0px',
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: ackStudio,
+          start: 'top 100%',   // as soon as top of section hits bottom of viewport
+          end: 'top 0%',       // done when section top is flush at viewport top
+          scrub: 0.8,
+        }
+      });
+    }
+
+    if (heroImg) {
+      // Hero image subtly scales down as the second section covers it (parallax exit)
+      gsap.to(heroImg, {
+        scale: 0.92,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#heroPinWrapper',
+          start: 'top top',
+          end: 'bottom top',
+          scrub: true,
+        }
+      });
+    }
+
+    // ===== PARALLAX IMAGES (GSAP ScrollTrigger) =====
+    // Only apply to studio-intro images (work cards have their own entrance/exit animations)
+    const parallaxTargets = document.querySelectorAll('.studio-intro-image img');
+    parallaxTargets.forEach(img => {
+      const force = 15; // percent
+      gsap.fromTo(img,
+        { yPercent: -force / 2 },
+        {
+          yPercent: force / 2,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: img.closest('.studio-intro-image'),
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true
+          }
+        }
+      );
+    });
+
+    // ===== ALL WORK GRID: PER-IMAGE PARALLAX =====
+    // Each aw-img-wrap scrolls at a different vertical speed for depth
+    const awSection = document.querySelector('.all-work-section');
+
+    document.querySelectorAll('.aw-img-wrap').forEach((wrap) => {
+      const img = wrap.querySelector('img');
+      if (!img) return;
+
+      // Speed varies by size class
+      let outerSpeed, innerSpeed;
+      if (wrap.classList.contains('aw-large')) { outerSpeed = -8; innerSpeed = 15; }
+      else if (wrap.classList.contains('aw-medium')) { outerSpeed = -14; innerSpeed = 20; }
+      else { outerSpeed = -22; innerSpeed = 25; } // small
+
+      // Outer parallax: the wrapper itself moves at different speed
+      gsap.to(wrap, {
+        yPercent: outerSpeed,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: awSection,
+          start: 'top bottom',
+          end: 'bottom top',
+          scrub: true,
+        }
+      });
+
+      // Inner parallax: image slightly counter-scrolls for depth within wrapper
+      gsap.fromTo(img,
+        { yPercent: -innerSpeed / 2 },
+        {
+          yPercent: innerSpeed / 2,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: wrap,
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true,
+          }
+        }
+      );
+    });
+
+
+
+
+
+    // ===== CENTER STANHOPE IMAGE: ZOOM TO FULL VIEWPORT =====
+    // This creates the seamless transition into the Vision section
+    const awCenterImgEl = document.getElementById('awCenterImg');
+    if (awCenterImgEl) {
+      // ===== ALL WORK TEXT FADE OUT =====
+      // Fade out the sticky text as the zoom begins
+      const awStickyWrapper = document.querySelector('.all-work-sticky-cta');
+      if (awStickyWrapper) {
+        gsap.to(awStickyWrapper, {
+          opacity: 0,
+          ease: 'power1.inOut',
+          scrollTrigger: {
+            trigger: awCenterImgEl,
+            start: 'top 80%',       // Start fading out when the zooming image comes into view
+            end: 'center center',   // Fully faded out by the time the center image hits the pin point
+            scrub: 1
+          }
+        });
+      }
+
+      // Use uniform scaling to ensure the image NEVER stretches or distorts (fixing the "chaos")
+      // We calculate the maximum scale needed to cover both width and height of viewport
+      const scaleMultiplier = () => {
+        const scaleX = window.innerWidth / awCenterImgEl.offsetWidth;
+        const scaleY = window.innerHeight / awCenterImgEl.offsetHeight;
+        // Add a tiny buffer (1.05) to ensure it completely bleeds past the edges with no gaps
+        return Math.max(scaleX, scaleY) * 1.05;
+      };
+
+      // Pin the central image mid-screen and zoom it out proportionally to cover the viewport
+      gsap.to(awCenterImgEl, {
+        scale: scaleMultiplier,
+        transformOrigin: 'center center',
+        ease: 'power2.inOut',
+        invalidateOnRefresh: true,
+        scrollTrigger: {
+          trigger: awCenterImgEl,
+          start: 'center center', // Pin exactly when the floating image hits the vertical center
+          end: '+=150%',          // Hold it pinned for 150vh of scrolling while it expands
+          scrub: 1,
+          pin: true,
+          pinSpacing: true        // This perfectly pushes the ensuing Vision section down so they overlap naturally
+        }
+      });
+    }
+
+    // ===== FOOTER REVEAL (PAGE SCALE-DOWN) =====
+    const pageWrapper = document.querySelector('.page-wrapper');
+    const footer = document.querySelector('.footer');
+
+    if (pageWrapper && footer) {
+      gsap.to(pageWrapper, {
+        scale: 0.97,
+        borderRadius: '1.2rem',
+        ease: 'none',
+        scrollTrigger: {
+          trigger: footer,
+          start: 'top bottom',
+          end: 'top 20%',
+          scrub: true,
+        }
+      });
+    }
+
+    // ===== ABOUT HEADING LINE-BY-LINE REVEAL =====
+    const aboutHeading = document.getElementById('aboutHeading');
+    if (aboutHeading) {
+      // Split text into lines by wrapping each word, then grouping into lines
+      const text = aboutHeading.innerText;
+      const words = text.split(' ');
+      aboutHeading.innerHTML = words.map(w => `<span class="word-wrap"><span class="word-inner">${w}</span></span>`).join(' ');
+
+      ScrollTrigger.create({
+        trigger: aboutHeading,
+        start: 'top 80%',
+        onEnter: () => {
+          gsap.to('.about-heading .word-inner', {
+            y: 0,
+            duration: 1,
+            stagger: 0.025,
+            ease: 'expo.out',
+          });
+        },
+        once: true
+      });
+    }
+
+    // ===== METHOD LIST HOVER INTERACTION =====
+    const methodItems = document.querySelectorAll('.method-item');
+    const methodImgs = document.querySelectorAll('.method-img');
+
+    function setActiveMethod(index) {
+      methodItems.forEach((item, i) => {
+        item.classList.toggle('active', i === index);
+      });
+      methodImgs.forEach((img, i) => {
+        img.classList.toggle('active', i === index);
+      });
+    }
+
+    // ===== VISION SECTION INTERACTION =====
+    const visionTitles = document.querySelectorAll('.vision-title');
+    const visionDescs = document.querySelectorAll('.vision-desc');
+    const visionImageEl = document.querySelector('.vision-image-block img');
+
+    function setActiveVision(index) {
+      visionTitles.forEach((t, i) => {
+        t.classList.toggle('active', i === index);
+      });
+      visionDescs.forEach((d, i) => {
+        d.classList.toggle('active', i === index);
+      });
+    }
+
+    visionTitles.forEach((title, i) => {
+      title.addEventListener('mouseenter', () => setActiveVision(i));
+      title.addEventListener('click', () => setActiveVision(i));
+    });
+
+    // Add parallax to vision background image + horizontal title scroll
+    const visionTrack = document.getElementById('visionTrack');
+    const visionSticky = document.getElementById('visionSticky');
+    const visionDuration = 250; // matches height:250vh in CSS
+
+    // ---- SEAMLESS ENTRY FADE-IN ----
+    // As the awCenterImg finishes zooming, the vision section overlaps it perfectly.
+    // We gently fade in the dark overlay and the track titles to complete the transition seamlessly.
+    // The vision bg is identical to the zoomed image, so no image seam is visible.
+    gsap.set('#visionSticky', { scale: 1, borderRadius: '0px' });
+
+    gsap.fromTo('.vision-overlay, .vision-titles-area, .vision-meta-row, .vision-bottom-bar',
+      { opacity: 0 },
+      {
+        opacity: 1,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '#visionSection',
+          start: 'top 80%', // Fade in as the section visually enters over the zooming image
+          end: 'top 20%',
+          scrub: 1
+        }
+      }
+    );
+
+    // ---- HORIZONTAL TITLE SCROLL during pin ----
+    if (visionTrack) {
+      const visionTl = gsap.timeline({
+        scrollTrigger: {
+          trigger: '#visionSection',
+          start: 'top top',
+          end: `+=${visionDuration}%`,
+          scrub: 0.6,
+          onUpdate: (self) => {
+            const newIdx = Math.min(2, Math.floor(self.progress * 3));
+            document.querySelectorAll('.vision-title').forEach((t, i) => t.classList.toggle('active', i === newIdx));
+            document.querySelectorAll('.vision-desc').forEach((d, i) => d.classList.toggle('active', i === newIdx));
+          }
+        }
+      });
+
+      visionTl.to(visionTrack, {
+        x: () => -(visionTrack.scrollWidth - window.innerWidth * 0.35),
+        ease: 'none',
+        invalidateOnRefresh: true,
+      });
+    }
+
+    // ---- PARALLAX on vision background image ----
+    const visionBgImg = document.getElementById('visionBgImg');
+    if (visionBgImg) {
+      gsap.to(visionBgImg, {
+        yPercent: 18,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '#visionSection',
+          start: 'top bottom',
+          end: 'bottom top',
+          scrub: true
+        }
+      });
+    }
+
+    methodItems.forEach((item) => {
+      item.addEventListener('mouseenter', () => {
+        setActiveMethod(parseInt(item.dataset.index));
+      });
+    });
+
+    // ===== STICKY WIDGET =====
+    const stickyWidget = document.getElementById('stickyWidget');
+    const stickyTitleEl = document.getElementById('stickyWidgetTitle');
+    const methodSection = document.getElementById('methodSection');
+
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const windowH = window.innerHeight;
+      let currentSection = '';
+
+      // Build dynamic map of sections including individual work cards
+      const workCards = Array.from(document.querySelectorAll('.work-card'));
+      const sectionMap = [
+        { selector: '.acknowledgement-studio', label: 'Studio' },
+        ...workCards.map(card => ({
+          element: card,
+          label: card.querySelector('.work-card-title') ? card.querySelector('.work-card-title').textContent.trim() : 'Selected Works'
+        })),
+        { selector: '.all-work-section', label: 'All Work' },
+        { selector: '#visionSection', label: 'Vision' },
+        { selector: '.method-section', label: 'Process' },
+      ];
+
+      sectionMap.forEach(item => {
+        const el = item.element || document.querySelector(item.selector);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          // Find the last element whose top is visibly breaking the threshold
+          if (rect.top <= windowH * 0.75) {
+            currentSection = item.label;
+          }
+        }
+      });
+
+      // Show/Hide logic
+      if (scrollY > windowH * 0.8 && currentSection) {
+        stickyWidget.classList.add('visible');
+
+        // ==== Check if we've reached the bottom of the METHOD section to trap the pill ====
+        if (methodSection) {
+          const methodRect = methodSection.getBoundingClientRect();
+          const pBottomOffset = 40; // distance from bottom of method section to stop at
+
+          if (methodRect.bottom <= (windowH - pBottomOffset)) {
+            // We've scrolled past the locking point inside Method section
+            // Anchor it absolute to the bottom of the page-wrapper (which holds Method)
+            stickyWidget.style.position = 'absolute';
+            // Need to calculate absolute Y relative to document
+            const methodAbsoluteBottom = window.scrollY + methodRect.bottom;
+            stickyWidget.style.top = `${methodAbsoluteBottom - pBottomOffset}px`;
+            stickyWidget.style.bottom = 'auto';
+            stickyWidget.style.transform = 'translateX(-50%)'; // Reset any vertical transform
+          } else {
+            // Normal fixed behavior floating at bottom of screen
+            stickyWidget.style.position = 'fixed';
+            stickyWidget.style.top = 'auto';
+            stickyWidget.style.bottom = '4rem';
+            stickyWidget.style.transform = 'translate(-50%, var(--y-offset, 0px))';
+          }
+        }
+
+        // Handle smooth GSAP transition if text changes
+        const currentTextElement = stickyTitleEl.querySelector('.current');
+        const currentText = currentTextElement ? currentTextElement.textContent.trim() : stickyTitleEl.textContent.trim();
+
+        if (currentText !== currentSection && !stickyTitleEl.isAnimating) {
+          stickyTitleEl.isAnimating = true;
+
+          // ... (keep the text animation logic identical) ...
+          if (!currentTextElement) {
+            stickyTitleEl.innerHTML = '';
+            const initialSpan = document.createElement('span');
+            initialSpan.className = 'current';
+            initialSpan.style.display = 'block';
+            initialSpan.textContent = currentText;
+            stickyTitleEl.appendChild(initialSpan);
+          }
+
+          const oldSpan = stickyTitleEl.querySelector('.current');
+          const newSpan = document.createElement('span');
+          newSpan.textContent = currentSection;
+          newSpan.className = 'next';
+          newSpan.style.display = 'block';
+          newSpan.style.position = 'absolute';
+          newSpan.style.top = '0';
+          newSpan.style.left = '0';
+          newSpan.style.padding = '1rem 1.6rem'; // match exact padding
+          newSpan.style.whiteSpace = 'nowrap';
+
+          stickyTitleEl.appendChild(newSpan);
+
+          gsap.to(stickyTitleEl, { width: newSpan.offsetWidth, duration: 0.4, ease: 'power2.inOut' });
+
+          gsap.to(oldSpan, { yPercent: -100, duration: 0.4, ease: 'power2.inOut' });
+          gsap.fromTo(newSpan, { yPercent: 100 }, {
+            yPercent: 0, duration: 0.4, ease: 'power2.inOut', onComplete: () => {
+              oldSpan.remove();
+              newSpan.className = 'current';
+              newSpan.style.position = 'relative';
+              stickyTitleEl.style.width = 'auto';
+              stickyTitleEl.isAnimating = false;
+            }
+          });
+        }
+
+      } else {
+        stickyWidget.classList.remove('visible');
+        // Reset styles when hidden to prevent glitches on scroll up
+        stickyWidget.style.position = 'fixed';
+        stickyWidget.style.top = 'auto';
+        stickyWidget.style.bottom = '4rem';
+      }
+    });
+
+    // ===== BACK TO TOP BUTTON =====
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    if (backToTopBtn) {
+      backToTopBtn.addEventListener('click', () => {
+        // Use lenis.scrollTo for buttery smooth scroll back to the top
+        lenis.scrollTo(0, { duration: 1.5, easing: (t) => 1 - Math.pow(1 - t, 5) });
+      });
+    }
+  </script>
+
+</body>
+
+</html>
